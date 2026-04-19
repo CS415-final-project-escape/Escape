@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04.umap",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04/Level04.umap",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/BP_snake.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/E_snakeState.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/BP_PatrolPoint.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04/BP_snake.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04/BP_PatrolPoint.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04/E_snakeState.uasset",
+				"C:/Users/Simon Lan/OneDrive/Documents/Illinois3/CS_415/Final_Project/Escape/Content/Level04/BP_LevelEndTrigger.uasset"
+			]
+		}
+	]
+}
